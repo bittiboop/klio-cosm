@@ -33,8 +33,8 @@ export default function Header({ onUserIconClick, onCartClick }){
     
     return(
         <div>
-            <header  style={styles.header} className={isScrolled ? 'scrolled' : ''}>
-                <div style={styles.container} className="container">
+            <header  style={styles.header} className={`site-header ${isScrolled ? 'scrolled' : ''}`}>
+                <div style={styles.container} className="container header-container">
                     <Link to="/">
                         <h1 style={styles.title}>Clio</h1>
                     </Link>
@@ -58,11 +58,12 @@ export default function Header({ onUserIconClick, onCartClick }){
                         </nav>
                     )}
                     
-                    <nav style={styles.icons}>
-                        <div style={styles.userIconContainer}>
+                    <nav style={styles.icons} className="icons">
+                        <div style={styles.userIconContainer} className="userIconContainer">
                             <button
                                 onClick={() => isAuthenticated ? setIsUserMenuOpen(!isUserMenuOpen) : onUserIconClick()}
                                 style={styles.userBtn}
+                                className="userBtn"
                                 title={isAuthenticated ? user?.name : 'Login'}
                             >
                                 <img src={userIcon} alt="user icon" />
@@ -97,13 +98,15 @@ export default function Header({ onUserIconClick, onCartClick }){
                         <button 
                             onClick={() => setIsSearchOpen(true)}
                             style={styles.searchBtn}
+                            className="searchBtn"
                         >
                             <img src={searchIcon} alt="search icon" />
                         </button>
-                        <div style={styles.cartContainer}>
+                        <div style={styles.cartContainer} className="cartContainer">
                             <button 
                                 onClick={onCartClick}
                                 style={styles.cartBtn}
+                                className="cartBtn"
                                 title="Shopping cart"
                             >
                                 <img src={cartIcon} alt="cart icon" />
@@ -135,6 +138,8 @@ const styles = {
         position: 'fixed',
         top: 0,
         width: '100%',
+        left: 0,
+        right: 0,
         backgroundColor: '#F1C3C3',
         zIndex: 1000,
         boxShadow: 'none',
@@ -143,7 +148,7 @@ const styles = {
         display: 'flex',
         justifyContent: 'space-between',
         alignItems: 'center',
-        padding: '15px 30px',
+        padding: '12px 18px',
         maxWidth: '1280px',
         margin: '0 auto',
         width: '100%',
@@ -166,7 +171,7 @@ const styles = {
     },
     mobileNav: {
         position: 'absolute',
-        top: '60px',
+        top: '100%',
         left: 0,
         right: 0,
         backgroundColor: '#fff',

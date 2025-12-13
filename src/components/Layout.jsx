@@ -32,6 +32,7 @@ const styles={
         padding: 0,
         flexWrap: 'wrap',
         boxSizing: 'border-box',
+        overflowX: 'hidden',
     },
     main: {
         flex: 1,
@@ -39,5 +40,6 @@ const styles={
         margin: 0,
         padding: 0,
         boxSizing: 'border-box',
+        overflowX: 'hidden',
     },
 }

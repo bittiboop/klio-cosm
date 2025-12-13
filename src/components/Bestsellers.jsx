@@ -88,6 +88,7 @@ const styles={
         margin: 0,
         padding: 0,
         boxSizing: 'border-box',
+        overflowX: 'hidden',
     },
     bestsellersContainer: (isMobile) => ({
         display: 'flex',
@@ -100,6 +101,7 @@ const styles={
         gap: isMobile ? '15px' : '20px',
         width: '100%',
         boxSizing: 'border-box',
+        overflow: 'hidden',
     }),
     imageSection: (isMobile) => ({
         flex: 1,
