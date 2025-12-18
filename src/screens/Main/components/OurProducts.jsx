@@ -15,7 +15,7 @@ export default function OurProducts() {
     }, []);
     return(
         <div style={styles.wrapper}>
-            <div style={styles.ourProductsContainer}>
+            <div style={styles.ourProductsContainer(isMobile)}>
                 <h2 style={styles.ourProductsTitle}>Our Products</h2>
                 <div style={styles.productsListContainer(isMobile)}>
                     {ProductList.products.slice(0,6).map((product) => (
@@ -33,13 +33,14 @@ const styles = {
         padding: 0,
         boxSizing: 'border-box',
     },
-    ourProductsContainer: {
+    ourProductsContainer: (isMobile) => ({
         maxWidth: '1120px',
         margin: '0 auto',
-        padding: '60px 20px',
+        padding: isMobile ? '40px 14px' : '60px 20px',
         width: '100%',
         boxSizing: 'border-box',
-    },
+        overflow: 'hidden',
+    }),
     ourProductsTitle: {
         fontSize: '32px',
         fontWeight: '400',

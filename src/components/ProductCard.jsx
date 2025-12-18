@@ -119,7 +119,8 @@ const styles = {
         alignItems: 'center',
     },
     card: (isMobile) => ({
-        width: isMobile ? '160px' : '280px',
+        width: isMobile ? '100%' : '280px',
+        maxWidth: isMobile ? '200px' : '320px',
         backgroundColor: '#f5f5f5',
         borderRadius: '8px',
         overflow: 'hidden',

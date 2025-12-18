@@ -99,14 +99,18 @@ export default function DealOfTheMonth() {
 const styles = {
     dealContainer: (isMobile) => ({
         width: '100%',
+        maxWidth: '100vw',
         margin: '0',
-        padding: isMobile ? '40px 0' : '77px 0',
+        padding: isMobile ? '24px 0' : '60px 0',
+        overflow: 'hidden',
     }),
     carouselWrapper: {
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
         width: '100%',
+        maxWidth: '100vw',
+        overflow: 'hidden',
     },
     navButtonLeft: (isMobile) => ({
         position: 'absolute',
@@ -145,10 +149,12 @@ const styles = {
     dealContent: (isMobile) => ({
         position: 'relative',
         width: '100%',
-        height: isMobile ? '300px' : '500px',
+        maxWidth: '100vw',
+        height: isMobile ? '320px' : '500px',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
+        overflow: 'hidden',
     }),
     dealImage: {
         width: '100%',

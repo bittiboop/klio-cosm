@@ -16,6 +16,18 @@ header a:hover {
     text-decoration: none;
 }
 
+header.site-header {
+    width: 100%;
+    left: 0;
+    right: 0;
+    overflow-x: clip;
+}
+
+header .header-container {
+    width: 100%;
+    padding: 12px 18px !important;
+}
+
 /* Mobile Responsive Header */
 @media (max-width: 1024px) {
     header nav {
@@ -28,39 +40,68 @@ header a:hover {
     }
 }
 
+@media (max-width: 900px) {
+    header .header-container {
+        padding: 10px 14px !important;
+    }
+
+    header h1 {
+        font-size: 30px !important;
+    }
+
+    .desktop-nav {
+        display: none !important;
+    }
+
+    .mobile-nav {
+        display: flex !important;
+    }
+
+    .hamburger-menu {
+        display: flex !important;
+    }
+
+    header .icons {
+        gap: 12px !important;
+        display: flex !important;
+        align-items: center !important;
+        margin-left: auto !important;
+    }
+
+    header button img {
+        width: 26px !important;
+        height: 26px !important;
+    }
+}
+
 @media (max-width: 768px) {
-    header {
-        padding: 12px 16px !important;
+    header .header-container {
+        padding: 10px 12px !important;
     }
     
     header h1 {
-        font-size: 32px !important;
-    }
-    
-    header nav {
-        gap: 12px !important;
-        font-size: 12px !important;
+        font-size: 28px !important;
     }
     
     header .icons {
         gap: 12px !important;
     }
-    
-    header button img {
-        width: 30px !important;
-        height: 30px !important;
-    }
 }
 
 @media (max-width: 480px) {
-    header {
-        padding: 10px 12px !important;
+    header .header-container {
+        padding: 8px 12px !important;
         gap: 8px !important;
     }
     
     header h1 {
-        font-size: 32px !important;
+        font-size: 24px !important;
         margin: 0 !important;
+    }
+    
+    header button img {
+        width: 24px !important;
+        height: 24px !important;
     }
     
     .desktop-nav {
